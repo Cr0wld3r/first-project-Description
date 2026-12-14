@@ -1,0 +1,15 @@
+# .github/workflows/ci.yml
+name: CI Pipeline
+
+# Chay khi co push hoac mo pull request
+on: [push, pull_request]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest          # may ao Linux do GitHub cap
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4    # keo code cua repo ve may ao
+
+      - name: Run a test step
+        run: echo "Day la buoc test dau tien trong CI/CD"
